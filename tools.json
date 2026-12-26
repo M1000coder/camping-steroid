@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Pack weight share",
+    "unit": "% of body weight",
+    "fields": [
+      {
+        "label": "Pack (kg)",
+        "default": 12.0
+      },
+      {
+        "label": "Body weight (kg)",
+        "default": 70.0
+      }
+    ],
+    "expr": "a/b*100"
+  },
+  {
+    "name": "Water needed",
+    "unit": "litres",
+    "fields": [
+      {
+        "label": "People",
+        "default": 2.0
+      },
+      {
+        "label": "Days",
+        "default": 3.0
+      },
+      {
+        "label": "Litres per person/day",
+        "default": 3.0
+      }
+    ],
+    "expr": "a*b*c"
+  },
+  {
+    "name": "Food weight",
+    "unit": "kg",
+    "fields": [
+      {
+        "label": "People",
+        "default": 2.0
+      },
+      {
+        "label": "Days",
+        "default": 3.0
+      },
+      {
+        "label": "Food kg/person/day",
+        "default": 0.8
+      }
+    ],
+    "expr": "a*b*c"
+  },
+  {
+    "name": "Tent footprint",
+    "unit": "m\u00b2",
+    "fields": [
+      {
+        "label": "Length (m)",
+        "default": 2.2
+      },
+      {
+        "label": "Width (m)",
+        "default": 1.6
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Sleeping warmth margin",
+    "unit": "\u00b0C",
+    "fields": [
+      {
+        "label": "Comfort rating (\u00b0C)",
+        "default": -5.0
+      },
+      {
+        "label": "Night temp (\u00b0C)",
+        "default": 3.0
+      }
+    ],
+    "expr": "b-a"
+  },
+  {
+    "name": "Gas canister days",
+    "unit": "days",
+    "fields": [
+      {
+        "label": "Gas (g)",
+        "default": 230.0
+      },
+      {
+        "label": "Use (g/day)",
+        "default": 25.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Hiking time (Naismith)",
+    "unit": "hours",
+    "fields": [
+      {
+        "label": "Distance (km)",
+        "default": 14.0
+      },
+      {
+        "label": "Ascent (m)",
+        "default": 600.0
+      }
+    ],
+    "expr": "a/5+b/600"
+  },
+  {
+    "name": "Calories hiking",
+    "unit": "kcal",
+    "fields": [
+      {
+        "label": "Weight (kg)",
+        "default": 70.0
+      },
+      {
+        "label": "Hours",
+        "default": 4.0
+      },
+      {
+        "label": "kcal/kg/hour",
+        "default": 6.0
+      }
+    ],
+    "expr": "a*b*c"
+  },
+  {
+    "name": "Sunset camp deadline",
+    "unit": "hours left",
+    "fields": [
+      {
+        "label": "Sunset hour",
+        "default": 19.5
+      },
+      {
+        "label": "Current hour",
+        "default": 15.5
+      },
+      {
+        "label": "Setup time (h)",
+        "default": 0.75
+      }
+    ],
+    "expr": "a-b-c"
+  },
+  {
+    "name": "Rain tarp area",
+    "unit": "m\u00b2",
+    "fields": [
+      {
+        "label": "Length (m)",
+        "default": 3.0
+      },
+      {
+        "label": "Width (m)",
+        "default": 2.5
+      },
+      {
+        "label": "Overhang factor",
+        "default": 1.15
+      }
+    ],
+    "expr": "a*b*c"
+  },
+  {
+    "name": "Group cost split",
+    "unit": "\u20ac/person",
+    "fields": [
+      {
+        "label": "Total cost (\u20ac)",
+        "default": 180.0
+      },
+      {
+        "label": "People",
+        "default": 4.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Carry water weight",
+    "unit": "kg",
+    "fields": [
+      {
+        "label": "Litres",
+        "default": 3.0
+      },
+      {
+        "label": "Container (kg)",
+        "default": 0.15
+      }
+    ],
+    "expr": "a+b"
+  }
+]
